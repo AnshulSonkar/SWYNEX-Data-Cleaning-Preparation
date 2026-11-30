@@ -1,0 +1,16 @@
+Rows/cols (raw): (891, 12)
+Missing values:
+Age         177
+Cabin       687
+Embarked      2
+Exact duplicate rows: 0
+Duplicate PassengerId: 0
+Duplicate Name (case/space-insensitive): 0
+Whitespace fixed in Name: 2 rows
+Whitespace fixed in Ticket: 0 rows
+Whitespace fixed in Cabin: 0 rows
+Whitespace fixed in Sex: 0 rows
+Whitespace fixed in Embarked: 0 rows
+Titles after harmonising: {'Mr': 519, 'Miss': 185, 'Mrs': 128, 'Master': 40, 'Other': 19}
+Fare == 0 rows: 15 (treated as missing: unlikely real ticket price)
+Rows/cols (cleaned): (891, 20) -> data/cleaned/titanic_cleaned.csv
